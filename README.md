@@ -37,8 +37,8 @@ A powerful, multi-provider SMS broadcasting tool that supports single and bulk m
 
 ### 1. Clone or Download
 ```bash
-git clone https://github.com/yourusername/felixsploit-sms.git
-cd felixsploit-sms
+git clone https://github.com/Blackjuiceplug/Felix0sploit.git
+cd Felix0sploit
 ```
 
 ### 2. Install Dependencies
