@@ -1,0 +1,21 @@
+{
+    "d7": {
+        "api_token": "your_d7_api_token_here",
+        "originator": "YourBrand"
+    },
+    "twilio": {
+        "account_sid": "your_twilio_account_sid",
+        "auth_token": "your_twilio_auth_token",
+        "from_number": "+1234567890"
+    },
+    "africastalking": {
+        "username": "your_username",
+        "api_key": "your_api_key",
+        "from": "YourSenderID"
+    },
+    "nexmo": {
+        "api_key": "your_nexmo_api_key",
+        "api_secret": "your_nexmo_api_secret",
+        "from": "YourBrand"
+    }
+}
